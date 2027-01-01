@@ -34,7 +34,7 @@ jobs:
           GO=true
           if [ "${{ github.event_name }}" = schedule ]; then
             SINCE=$(date -u -d '20 hours ago' +%Y-%m-%dT%H:%M:%SZ)
-            NEW=$(gh api "repos/$REPO/releases?per_page=5" --jq "[.[] | select(.created_at >= \"$SINCE\")] | length" 2>/dev/null) || NEW=0
+            NEW=$(gh api "repos/$REPO/releases?per_page=5" --jq "[.[] | select(.published_at >= \"$SINCE\")] | length" 2>/dev/null) || NEW=0
             case "$NEW" in ''|*[!0-9]*) NEW=0;; esac
             if [ "$NEW" -gt 0 ]; then GO=false; echo "Already collected in the last 20 hours; this slot does nothing."; fi
             if [ "$GO" = true ]; then
