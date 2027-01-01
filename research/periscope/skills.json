@@ -1,0 +1,1983 @@
+{
+ "version": "2026-12-10",
+ "substitute_fns": [
+  "dl-framework",
+  "ml-library",
+  "data-library",
+  "llm-framework",
+  "vector-db",
+  "llm-provider",
+  "ml-tracking",
+  "ml-pipeline",
+  "ml-platform",
+  "ml-serving",
+  "orchestration",
+  "warehouse",
+  "data-stream",
+  "cloud",
+  "bi",
+  "lang"
+ ],
+ "note": "AI skills dictionary for Periscope. Skills sharing a function group (fn) can stand in for each other; that is how Periscope suggests other ways to do a job. Built by build_skills.py.",
+ "categories": [
+  {
+   "id": "found",
+   "name": "ML and statistics foundations",
+   "what": "Turns data into models: choosing algorithms, training and validating them, and judging whether results hold up."
+  },
+  {
+   "id": "dlfw",
+   "name": "Model frameworks and libraries",
+   "what": "The toolkits used to build and train models day to day."
+  },
+  {
+   "id": "genai",
+   "name": "Generative AI and LLM application building",
+   "what": "Builds products on top of large language models: prompting, retrieval, agents and the glue between model and product."
+  },
+  {
+   "id": "domain",
+   "name": "AI specialisms",
+   "what": "The problem areas a model is applied to; each brings its own data types and methods."
+  },
+  {
+   "id": "mlops",
+   "name": "MLOps, LLMOps and model serving",
+   "what": "Gets models into production and keeps them healthy: pipelines, deployment, monitoring and cost control."
+  },
+  {
+   "id": "infra",
+   "name": "AI infrastructure, GPUs and compute",
+   "what": "The hardware and systems layer: GPUs, kernels, clusters and high-performance computing that training and inference run on."
+  },
+  {
+   "id": "data",
+   "name": "Data engineering for AI",
+   "what": "Collects, cleans and moves the data models learn from, at scale."
+  },
+  {
+   "id": "cloud",
+   "name": "Cloud and platform engineering",
+   "what": "Runs AI systems reliably: cloud services, containers and infrastructure as code."
+  },
+  {
+   "id": "lang",
+   "name": "Programming languages",
+   "what": "The languages the work is written in."
+  },
+  {
+   "id": "research",
+   "name": "Research",
+   "what": "Pushes the state of the art: running novel experiments and publishing the results."
+  },
+  {
+   "id": "gov",
+   "name": "Responsible AI, safety and governance",
+   "what": "Makes AI safe, fair and compliant: policies, risk reviews, testing for harm and regulation."
+  },
+  {
+   "id": "product",
+   "name": "AI product, strategy and adoption",
+   "what": "Decides what to build with AI and helps organisations adopt it."
+  },
+  {
+   "id": "analytics",
+   "name": "Analytics and business intelligence",
+   "what": "Explains what the data says to people who decide."
+  }
+ ],
+ "skills": [
+  {
+   "id": "machine-learning",
+   "name": "Machine learning",
+   "cat": "found",
+   "fn": "ml-core",
+   "aliases": [
+    "machine learning",
+    "ML models",
+    "ML algorithms",
+    "predictive modeling",
+    "predictive modelling"
+   ]
+  },
+  {
+   "id": "deep-learning",
+   "name": "Deep learning",
+   "cat": "found",
+   "fn": "ml-core",
+   "aliases": [
+    "deep learning",
+    "deep neural networks",
+    "neural networks",
+    "DNN"
+   ]
+  },
+  {
+   "id": "supervised-learning",
+   "name": "Supervised learning",
+   "cat": "found",
+   "fn": "ml-core",
+   "aliases": [
+    "supervised learning",
+    "classification models",
+    "regression models"
+   ]
+  },
+  {
+   "id": "unsupervised-learning",
+   "name": "Unsupervised learning",
+   "cat": "found",
+   "fn": "ml-core",
+   "aliases": [
+    "unsupervised learning",
+    "clustering",
+    "dimensionality reduction",
+    "anomaly detection"
+   ]
+  },
+  {
+   "id": "statistics",
+   "name": "Statistics",
+   "cat": "found",
+   "fn": "stats",
+   "aliases": [
+    "statistics",
+    "statistical modeling",
+    "statistical modelling",
+    "statistical analysis",
+    "hypothesis testing",
+    "bayesian statistics",
+    "bayesian inference"
+   ]
+  },
+  {
+   "id": "probability",
+   "name": "Probability",
+   "cat": "found",
+   "fn": "stats",
+   "aliases": [
+    "probability theory",
+    "probabilistic modeling",
+    "probabilistic models"
+   ]
+  },
+  {
+   "id": "causal-inference",
+   "name": "Causal inference",
+   "cat": "found",
+   "fn": "stats",
+   "aliases": [
+    "causal inference",
+    "causal modeling",
+    "uplift modeling",
+    "econometrics"
+   ]
+  },
+  {
+   "id": "experimentation-and-a-b-testing",
+   "name": "Experimentation and A/B testing",
+   "cat": "found",
+   "fn": "stats",
+   "aliases": [
+    "A/B testing",
+    "AB testing",
+    "experimentation platform",
+    "online experiments",
+    "controlled experiments"
+   ]
+  },
+  {
+   "id": "linear-algebra",
+   "name": "Linear algebra",
+   "cat": "found",
+   "fn": "math",
+   "aliases": [
+    "linear algebra"
+   ]
+  },
+  {
+   "id": "optimization",
+   "name": "Optimization",
+   "cat": "found",
+   "fn": "math",
+   "aliases": [
+    "convex optimization",
+    "numerical optimization",
+    "mathematical optimization",
+    "operations research"
+   ]
+  },
+  {
+   "id": "gradient-boosting",
+   "name": "Gradient boosting",
+   "cat": "found",
+   "fn": "ml-method",
+   "aliases": [
+    "gradient boosting",
+    "boosted trees",
+    "GBDT",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost"
+   ]
+  },
+  {
+   "id": "time-series-forecasting",
+   "name": "Time-series forecasting",
+   "cat": "found",
+   "fn": "ml-method",
+   "aliases": [
+    "time series",
+    "time-series",
+    "forecasting models",
+    "demand forecasting",
+    "ARIMA",
+    "Prophet"
+   ]
+  },
+  {
+   "id": "reinforcement-learning",
+   "name": "Reinforcement learning",
+   "cat": "found",
+   "fn": "ml-method",
+   "aliases": [
+    "reinforcement learning",
+    "deep reinforcement learning",
+    "=RL",
+    "policy gradient",
+    "PPO"
+   ]
+  },
+  {
+   "id": "graph-machine-learning",
+   "name": "Graph machine learning",
+   "cat": "found",
+   "fn": "ml-method",
+   "aliases": [
+    "graph neural networks",
+    "GNN",
+    "GNNs",
+    "graph machine learning",
+    "knowledge graphs",
+    "knowledge graph"
+   ]
+  },
+  {
+   "id": "recommender-systems",
+   "name": "Recommender systems",
+   "cat": "found",
+   "fn": "ml-method",
+   "aliases": [
+    "recommender systems",
+    "recommendation systems",
+    "recommendation engines",
+    "recsys",
+    "ranking models",
+    "learning to rank",
+    "personalization models"
+   ]
+  },
+  {
+   "id": "generative-models",
+   "name": "Generative models",
+   "cat": "found",
+   "fn": "ml-method",
+   "aliases": [
+    "generative models",
+    "generative modeling",
+    "diffusion models",
+    "GANs",
+    "variational autoencoders",
+    "VAEs"
+   ]
+  },
+  {
+   "id": "self-supervised-learning",
+   "name": "Self-supervised learning",
+   "cat": "found",
+   "fn": "ml-method",
+   "aliases": [
+    "self-supervised learning",
+    "contrastive learning",
+    "representation learning"
+   ]
+  },
+  {
+   "id": "federated-learning",
+   "name": "Federated learning",
+   "cat": "found",
+   "fn": "ml-method",
+   "aliases": [
+    "federated learning"
+   ]
+  },
+  {
+   "id": "pytorch",
+   "name": "PyTorch",
+   "cat": "dlfw",
+   "fn": "dl-framework",
+   "aliases": [
+    "PyTorch",
+    "torch"
+   ]
+  },
+  {
+   "id": "tensorflow",
+   "name": "TensorFlow",
+   "cat": "dlfw",
+   "fn": "dl-framework",
+   "aliases": [
+    "TensorFlow",
+    "tf.keras"
+   ]
+  },
+  {
+   "id": "jax",
+   "name": "JAX",
+   "cat": "dlfw",
+   "fn": "dl-framework",
+   "aliases": [
+    "=JAX",
+    "Flax"
+   ]
+  },
+  {
+   "id": "keras",
+   "name": "Keras",
+   "cat": "dlfw",
+   "fn": "dl-framework",
+   "aliases": [
+    "Keras"
+   ]
+  },
+  {
+   "id": "scikit-learn",
+   "name": "scikit-learn",
+   "cat": "dlfw",
+   "fn": "ml-library",
+   "aliases": [
+    "scikit-learn",
+    "sklearn",
+    "scikit learn"
+   ]
+  },
+  {
+   "id": "hugging-face-transformers",
+   "name": "Hugging Face Transformers",
+   "cat": "dlfw",
+   "fn": "ml-library",
+   "aliases": [
+    "Hugging Face",
+    "HuggingFace",
+    "transformers library",
+    "HF Transformers"
+   ]
+  },
+  {
+   "id": "pandas",
+   "name": "pandas",
+   "cat": "dlfw",
+   "fn": "data-library",
+   "aliases": [
+    "pandas"
+   ]
+  },
+  {
+   "id": "numpy",
+   "name": "NumPy",
+   "cat": "dlfw",
+   "fn": "data-library",
+   "aliases": [
+    "NumPy"
+   ]
+  },
+  {
+   "id": "polars",
+   "name": "Polars",
+   "cat": "dlfw",
+   "fn": "data-library",
+   "aliases": [
+    "Polars"
+   ]
+  },
+  {
+   "id": "spacy",
+   "name": "spaCy",
+   "cat": "dlfw",
+   "fn": "ml-library",
+   "aliases": [
+    "spaCy"
+   ]
+  },
+  {
+   "id": "opencv",
+   "name": "OpenCV",
+   "cat": "dlfw",
+   "fn": "ml-library",
+   "aliases": [
+    "OpenCV"
+   ]
+  },
+  {
+   "id": "pytorch-lightning",
+   "name": "PyTorch Lightning",
+   "cat": "dlfw",
+   "fn": "ml-library",
+   "aliases": [
+    "PyTorch Lightning"
+   ]
+  },
+  {
+   "id": "large-language-models",
+   "name": "Large language models",
+   "cat": "genai",
+   "fn": "llm-core",
+   "aliases": [
+    "large language models",
+    "large language model",
+    "LLMs",
+    "=LLM",
+    "foundation models",
+    "frontier models"
+   ]
+  },
+  {
+   "id": "generative-ai",
+   "name": "Generative AI",
+   "cat": "genai",
+   "fn": "llm-core",
+   "aliases": [
+    "generative AI",
+    "GenAI",
+    "Gen AI",
+    "generative artificial intelligence"
+   ]
+  },
+  {
+   "id": "transformer-architectures",
+   "name": "Transformer architectures",
+   "cat": "genai",
+   "fn": "llm-core",
+   "aliases": [
+    "transformer architecture",
+    "transformer architectures",
+    "transformer models",
+    "attention mechanisms",
+    "self-attention"
+   ]
+  },
+  {
+   "id": "prompt-engineering",
+   "name": "Prompt engineering",
+   "cat": "genai",
+   "fn": "llm-app",
+   "aliases": [
+    "prompt engineering",
+    "prompt design",
+    "prompting techniques",
+    "prompt optimization"
+   ]
+  },
+  {
+   "id": "retrieval-augmented-generation-rag",
+   "name": "Retrieval-augmented generation (RAG)",
+   "cat": "genai",
+   "fn": "llm-app",
+   "aliases": [
+    "retrieval augmented generation",
+    "retrieval-augmented generation",
+    "=RAG",
+    "RAG pipelines",
+    "RAG systems"
+   ]
+  },
+  {
+   "id": "ai-agents",
+   "name": "AI agents",
+   "cat": "genai",
+   "fn": "llm-app",
+   "aliases": [
+    "AI agents",
+    "agentic AI",
+    "agentic systems",
+    "agentic workflows",
+    "LLM agents",
+    "autonomous agents",
+    "multi-agent systems",
+    "multi-agent"
+   ]
+  },
+  {
+   "id": "tool-use-and-function-calling",
+   "name": "Tool use and function calling",
+   "cat": "genai",
+   "fn": "llm-app",
+   "aliases": [
+    "function calling",
+    "tool calling",
+    "tool use"
+   ]
+  },
+  {
+   "id": "model-context-protocol-mcp",
+   "name": "Model Context Protocol (MCP)",
+   "cat": "genai",
+   "fn": "llm-app",
+   "aliases": [
+    "Model Context Protocol",
+    "=MCP",
+    "MCP servers"
+   ]
+  },
+  {
+   "id": "embeddings-and-semantic-search",
+   "name": "Embeddings and semantic search",
+   "cat": "genai",
+   "fn": "llm-app",
+   "aliases": [
+    "embeddings",
+    "vector embeddings",
+    "semantic search",
+    "dense retrieval",
+    "hybrid search"
+   ]
+  },
+  {
+   "id": "structured-outputs",
+   "name": "Structured outputs",
+   "cat": "genai",
+   "fn": "llm-app",
+   "aliases": [
+    "structured outputs",
+    "JSON mode"
+   ]
+  },
+  {
+   "id": "langchain",
+   "name": "LangChain",
+   "cat": "genai",
+   "fn": "llm-framework",
+   "aliases": [
+    "LangChain"
+   ]
+  },
+  {
+   "id": "langgraph",
+   "name": "LangGraph",
+   "cat": "genai",
+   "fn": "llm-framework",
+   "aliases": [
+    "LangGraph"
+   ]
+  },
+  {
+   "id": "llamaindex",
+   "name": "LlamaIndex",
+   "cat": "genai",
+   "fn": "llm-framework",
+   "aliases": [
+    "LlamaIndex",
+    "Llama Index",
+    "GPT Index"
+   ]
+  },
+  {
+   "id": "haystack",
+   "name": "Haystack",
+   "cat": "genai",
+   "fn": "llm-framework",
+   "aliases": [
+    "Haystack"
+   ]
+  },
+  {
+   "id": "dspy",
+   "name": "DSPy",
+   "cat": "genai",
+   "fn": "llm-framework",
+   "aliases": [
+    "DSPy"
+   ]
+  },
+  {
+   "id": "semantic-kernel",
+   "name": "Semantic Kernel",
+   "cat": "genai",
+   "fn": "llm-framework",
+   "aliases": [
+    "Semantic Kernel"
+   ]
+  },
+  {
+   "id": "crewai",
+   "name": "CrewAI",
+   "cat": "genai",
+   "fn": "llm-framework",
+   "aliases": [
+    "CrewAI"
+   ]
+  },
+  {
+   "id": "autogen",
+   "name": "AutoGen",
+   "cat": "genai",
+   "fn": "llm-framework",
+   "aliases": [
+    "AutoGen"
+   ]
+  },
+  {
+   "id": "openai-agents-sdk",
+   "name": "OpenAI Agents SDK",
+   "cat": "genai",
+   "fn": "llm-framework",
+   "aliases": [
+    "OpenAI Agents SDK",
+    "Agents SDK"
+   ]
+  },
+  {
+   "id": "google-adk",
+   "name": "Google ADK",
+   "cat": "genai",
+   "fn": "llm-framework",
+   "aliases": [
+    "Agent Development Kit",
+    "Google ADK"
+   ]
+  },
+  {
+   "id": "vector-databases",
+   "name": "Vector databases",
+   "cat": "genai",
+   "fn": "vector-db",
+   "aliases": [
+    "vector databases",
+    "vector database",
+    "vector stores",
+    "vector store",
+    "vector DB"
+   ]
+  },
+  {
+   "id": "pinecone",
+   "name": "Pinecone",
+   "cat": "genai",
+   "fn": "vector-db",
+   "aliases": [
+    "Pinecone"
+   ]
+  },
+  {
+   "id": "weaviate",
+   "name": "Weaviate",
+   "cat": "genai",
+   "fn": "vector-db",
+   "aliases": [
+    "Weaviate"
+   ]
+  },
+  {
+   "id": "milvus",
+   "name": "Milvus",
+   "cat": "genai",
+   "fn": "vector-db",
+   "aliases": [
+    "Milvus",
+    "Zilliz"
+   ]
+  },
+  {
+   "id": "qdrant",
+   "name": "Qdrant",
+   "cat": "genai",
+   "fn": "vector-db",
+   "aliases": [
+    "Qdrant"
+   ]
+  },
+  {
+   "id": "pgvector",
+   "name": "pgvector",
+   "cat": "genai",
+   "fn": "vector-db",
+   "aliases": [
+    "pgvector"
+   ]
+  },
+  {
+   "id": "chroma",
+   "name": "Chroma",
+   "cat": "genai",
+   "fn": "vector-db",
+   "aliases": [
+    "ChromaDB",
+    "=Chroma"
+   ]
+  },
+  {
+   "id": "faiss",
+   "name": "FAISS",
+   "cat": "genai",
+   "fn": "vector-db",
+   "aliases": [
+    "FAISS"
+   ]
+  },
+  {
+   "id": "elasticsearch-opensearch",
+   "name": "Elasticsearch / OpenSearch",
+   "cat": "genai",
+   "fn": "vector-db",
+   "aliases": [
+    "Elasticsearch",
+    "OpenSearch",
+    "Elastic Search"
+   ]
+  },
+  {
+   "id": "openai-api-gpt-models",
+   "name": "OpenAI API / GPT models",
+   "cat": "genai",
+   "fn": "llm-provider",
+   "aliases": [
+    "OpenAI API",
+    "GPT-4",
+    "GPT-4o",
+    "GPT-5",
+    "ChatGPT",
+    "=GPT",
+    "OpenAI models"
+   ]
+  },
+  {
+   "id": "anthropic-claude",
+   "name": "Anthropic Claude",
+   "cat": "genai",
+   "fn": "llm-provider",
+   "aliases": [
+    "Claude",
+    "Anthropic API"
+   ]
+  },
+  {
+   "id": "google-gemini",
+   "name": "Google Gemini",
+   "cat": "genai",
+   "fn": "llm-provider",
+   "aliases": [
+    "Gemini"
+   ]
+  },
+  {
+   "id": "llama-meta",
+   "name": "Llama (Meta)",
+   "cat": "genai",
+   "fn": "llm-provider",
+   "aliases": [
+    "Llama 2",
+    "Llama 3",
+    "Llama 4",
+    "=Llama",
+    "=LLaMA"
+   ]
+  },
+  {
+   "id": "mistral-models",
+   "name": "Mistral models",
+   "cat": "genai",
+   "fn": "llm-provider",
+   "aliases": [
+    "Mistral",
+    "Mixtral"
+   ]
+  },
+  {
+   "id": "azure-openai",
+   "name": "Azure OpenAI",
+   "cat": "genai",
+   "fn": "llm-provider",
+   "aliases": [
+    "Azure OpenAI"
+   ]
+  },
+  {
+   "id": "amazon-bedrock",
+   "name": "Amazon Bedrock",
+   "cat": "genai",
+   "fn": "llm-provider",
+   "aliases": [
+    "Amazon Bedrock",
+    "AWS Bedrock",
+    "=Bedrock"
+   ]
+  },
+  {
+   "id": "open-weight-models",
+   "name": "Open-weight models",
+   "cat": "genai",
+   "fn": "llm-provider",
+   "aliases": [
+    "open-source LLMs",
+    "open source LLMs",
+    "open-weight models",
+    "open weights models",
+    "Qwen",
+    "DeepSeek"
+   ]
+  },
+  {
+   "id": "fine-tuning",
+   "name": "Fine-tuning",
+   "cat": "genai",
+   "fn": "llm-train",
+   "aliases": [
+    "fine-tuning",
+    "fine tuning",
+    "finetuning",
+    "supervised fine-tuning",
+    "=SFT",
+    "instruction tuning"
+   ]
+  },
+  {
+   "id": "parameter-efficient-fine-tuning-lora",
+   "name": "Parameter-efficient fine-tuning (LoRA)",
+   "cat": "genai",
+   "fn": "llm-train",
+   "aliases": [
+    "LoRA",
+    "QLoRA",
+    "PEFT",
+    "parameter-efficient fine-tuning",
+    "adapters"
+   ]
+  },
+  {
+   "id": "rlhf-and-preference-optimization",
+   "name": "RLHF and preference optimization",
+   "cat": "genai",
+   "fn": "llm-train",
+   "aliases": [
+    "RLHF",
+    "reinforcement learning from human feedback",
+    "=DPO",
+    "direct preference optimization",
+    "RLAIF",
+    "reward modeling",
+    "reward models"
+   ]
+  },
+  {
+   "id": "pre-training",
+   "name": "Pre-training",
+   "cat": "genai",
+   "fn": "llm-train",
+   "aliases": [
+    "pre-training",
+    "pretraining",
+    "=LLM pretraining",
+    "continued pretraining"
+   ]
+  },
+  {
+   "id": "distillation",
+   "name": "Distillation",
+   "cat": "genai",
+   "fn": "llm-train",
+   "aliases": [
+    "knowledge distillation",
+    "model distillation",
+    "=distillation"
+   ]
+  },
+  {
+   "id": "synthetic-data-generation",
+   "name": "Synthetic data generation",
+   "cat": "genai",
+   "fn": "llm-train",
+   "aliases": [
+    "synthetic data"
+   ]
+  },
+  {
+   "id": "llm-evaluation",
+   "name": "LLM evaluation",
+   "cat": "genai",
+   "fn": "llm-eval",
+   "aliases": [
+    "LLM evaluation",
+    "model evaluation",
+    "evals",
+    "evaluation frameworks",
+    "benchmarking models",
+    "LLM-as-a-judge"
+   ]
+  },
+  {
+   "id": "guardrails-and-content-safety",
+   "name": "Guardrails and content safety",
+   "cat": "genai",
+   "fn": "llm-eval",
+   "aliases": [
+    "guardrails",
+    "content moderation",
+    "content safety",
+    "jailbreak",
+    "prompt injection"
+   ]
+  },
+  {
+   "id": "natural-language-processing",
+   "name": "Natural language processing",
+   "cat": "domain",
+   "fn": "domain",
+   "aliases": [
+    "natural language processing",
+    "=NLP",
+    "natural language understanding",
+    "=NLU",
+    "text mining",
+    "text classification",
+    "named entity recognition",
+    "=NER"
+   ]
+  },
+  {
+   "id": "computer-vision",
+   "name": "Computer vision",
+   "cat": "domain",
+   "fn": "domain",
+   "aliases": [
+    "computer vision",
+    "image recognition",
+    "object detection",
+    "image segmentation",
+    "image classification",
+    "visual perception"
+   ]
+  },
+  {
+   "id": "speech-and-audio-ai",
+   "name": "Speech and audio AI",
+   "cat": "domain",
+   "fn": "domain",
+   "aliases": [
+    "speech recognition",
+    "automatic speech recognition",
+    "=ASR",
+    "text-to-speech",
+    "=TTS",
+    "speech synthesis",
+    "audio processing",
+    "speech processing"
+   ]
+  },
+  {
+   "id": "multimodal-ai",
+   "name": "Multimodal AI",
+   "cat": "domain",
+   "fn": "domain",
+   "aliases": [
+    "multimodal",
+    "multi-modal",
+    "vision-language models",
+    "vision language models",
+    "=VLM",
+    "VLMs"
+   ]
+  },
+  {
+   "id": "robotics-and-autonomy",
+   "name": "Robotics and autonomy",
+   "cat": "domain",
+   "fn": "domain",
+   "aliases": [
+    "robotics",
+    "autonomous driving",
+    "autonomous vehicles",
+    "self-driving",
+    "motion planning",
+    "SLAM",
+    "perception systems"
+   ]
+  },
+  {
+   "id": "search-and-ranking",
+   "name": "Search and ranking",
+   "cat": "domain",
+   "fn": "domain",
+   "aliases": [
+    "search ranking",
+    "information retrieval",
+    "search relevance",
+    "query understanding"
+   ]
+  },
+  {
+   "id": "fraud-and-risk-modelling",
+   "name": "Fraud and risk modelling",
+   "cat": "domain",
+   "fn": "domain",
+   "aliases": [
+    "fraud detection",
+    "credit risk models",
+    "credit risk modeling",
+    "risk models",
+    "anti-money laundering",
+    "=AML"
+   ]
+  },
+  {
+   "id": "document-ai-and-ocr",
+   "name": "Document AI and OCR",
+   "cat": "domain",
+   "fn": "domain",
+   "aliases": [
+    "document AI",
+    "=OCR",
+    "optical character recognition",
+    "intelligent document processing",
+    "=IDP"
+   ]
+  },
+  {
+   "id": "conversational-ai",
+   "name": "Conversational AI",
+   "cat": "domain",
+   "fn": "domain",
+   "aliases": [
+    "conversational AI",
+    "chatbots",
+    "chatbot",
+    "virtual assistants",
+    "dialogue systems"
+   ]
+  },
+  {
+   "id": "mlops",
+   "name": "MLOps",
+   "cat": "mlops",
+   "fn": "mlops",
+   "aliases": [
+    "MLOps",
+    "ML Ops",
+    "machine learning operations",
+    "ML engineering practices"
+   ]
+  },
+  {
+   "id": "llmops",
+   "name": "LLMOps",
+   "cat": "mlops",
+   "fn": "mlops",
+   "aliases": [
+    "LLMOps",
+    "LLM Ops",
+    "GenAIOps"
+   ]
+  },
+  {
+   "id": "model-deployment",
+   "name": "Model deployment",
+   "cat": "mlops",
+   "fn": "mlops",
+   "aliases": [
+    "model deployment",
+    "deploying models",
+    "model serving",
+    "ML deployment",
+    "productionizing models",
+    "production ML"
+   ]
+  },
+  {
+   "id": "model-monitoring",
+   "name": "Model monitoring",
+   "cat": "mlops",
+   "fn": "mlops",
+   "aliases": [
+    "model monitoring",
+    "drift detection",
+    "data drift",
+    "model drift",
+    "ML observability",
+    "LLM observability"
+   ]
+  },
+  {
+   "id": "mlflow",
+   "name": "MLflow",
+   "cat": "mlops",
+   "fn": "ml-tracking",
+   "aliases": [
+    "MLflow"
+   ]
+  },
+  {
+   "id": "weights-biases",
+   "name": "Weights & Biases",
+   "cat": "mlops",
+   "fn": "ml-tracking",
+   "aliases": [
+    "Weights & Biases",
+    "Weights and Biases",
+    "=W&B",
+    "wandb"
+   ]
+  },
+  {
+   "id": "kubeflow",
+   "name": "Kubeflow",
+   "cat": "mlops",
+   "fn": "ml-pipeline",
+   "aliases": [
+    "Kubeflow"
+   ]
+  },
+  {
+   "id": "feature-stores",
+   "name": "Feature stores",
+   "cat": "mlops",
+   "fn": "ml-pipeline",
+   "aliases": [
+    "feature store",
+    "feature stores",
+    "Feast",
+    "Tecton"
+   ]
+  },
+  {
+   "id": "amazon-sagemaker",
+   "name": "Amazon SageMaker",
+   "cat": "mlops",
+   "fn": "ml-platform",
+   "aliases": [
+    "SageMaker"
+   ]
+  },
+  {
+   "id": "google-vertex-ai",
+   "name": "Google Vertex AI",
+   "cat": "mlops",
+   "fn": "ml-platform",
+   "aliases": [
+    "Vertex AI",
+    "=Vertex"
+   ]
+  },
+  {
+   "id": "azure-machine-learning",
+   "name": "Azure Machine Learning",
+   "cat": "mlops",
+   "fn": "ml-platform",
+   "aliases": [
+    "Azure Machine Learning",
+    "Azure ML",
+    "Azure AI Foundry",
+    "Azure AI Studio"
+   ]
+  },
+  {
+   "id": "databricks",
+   "name": "Databricks",
+   "cat": "mlops",
+   "fn": "ml-platform",
+   "aliases": [
+    "Databricks",
+    "Mosaic AI"
+   ]
+  },
+  {
+   "id": "vllm",
+   "name": "vLLM",
+   "cat": "mlops",
+   "fn": "ml-serving",
+   "aliases": [
+    "vLLM"
+   ]
+  },
+  {
+   "id": "nvidia-triton-inference-server",
+   "name": "NVIDIA Triton Inference Server",
+   "cat": "mlops",
+   "fn": "ml-serving",
+   "aliases": [
+    "Triton Inference Server",
+    "=Triton server"
+   ]
+  },
+  {
+   "id": "tensorrt",
+   "name": "TensorRT",
+   "cat": "mlops",
+   "fn": "ml-serving",
+   "aliases": [
+    "TensorRT",
+    "TensorRT-LLM"
+   ]
+  },
+  {
+   "id": "onnx",
+   "name": "ONNX",
+   "cat": "mlops",
+   "fn": "ml-serving",
+   "aliases": [
+    "=ONNX",
+    "ONNX Runtime"
+   ]
+  },
+  {
+   "id": "text-generation-inference",
+   "name": "Text Generation Inference",
+   "cat": "mlops",
+   "fn": "ml-serving",
+   "aliases": [
+    "Text Generation Inference",
+    "=TGI"
+   ]
+  },
+  {
+   "id": "ray",
+   "name": "Ray",
+   "cat": "mlops",
+   "fn": "ml-serving",
+   "aliases": [
+    "=Ray",
+    "Ray Serve",
+    "Ray Train",
+    "Anyscale"
+   ]
+  },
+  {
+   "id": "bentoml-kserve",
+   "name": "BentoML / KServe",
+   "cat": "mlops",
+   "fn": "ml-serving",
+   "aliases": [
+    "BentoML",
+    "KServe",
+    "Seldon"
+   ]
+  },
+  {
+   "id": "model-optimization-and-quantization",
+   "name": "Model optimization and quantization",
+   "cat": "mlops",
+   "fn": "ml-perf",
+   "aliases": [
+    "quantization",
+    "model compression",
+    "pruning",
+    "model optimization",
+    "inference optimization"
+   ]
+  },
+  {
+   "id": "distributed-training",
+   "name": "Distributed training",
+   "cat": "mlops",
+   "fn": "ml-perf",
+   "aliases": [
+    "distributed training",
+    "data parallelism",
+    "model parallelism",
+    "tensor parallelism",
+    "pipeline parallelism",
+    "FSDP",
+    "DeepSpeed",
+    "Megatron",
+    "Megatron-LM",
+    "=ZeRO"
+   ]
+  },
+  {
+   "id": "inference-at-scale",
+   "name": "Inference at scale",
+   "cat": "mlops",
+   "fn": "ml-perf",
+   "aliases": [
+    "inference at scale",
+    "low-latency inference",
+    "large-scale inference",
+    "LLM inference",
+    "batch inference"
+   ]
+  },
+  {
+   "id": "cuda",
+   "name": "CUDA",
+   "cat": "infra",
+   "fn": "gpu",
+   "aliases": [
+    "=CUDA"
+   ]
+  },
+  {
+   "id": "gpu-programming",
+   "name": "GPU programming",
+   "cat": "infra",
+   "fn": "gpu",
+   "aliases": [
+    "GPU programming",
+    "GPU kernels",
+    "kernel optimization",
+    "GPU optimization",
+    "=cuDNN",
+    "=CUTLASS"
+   ]
+  },
+  {
+   "id": "openai-triton-kernel-language",
+   "name": "OpenAI Triton (kernel language)",
+   "cat": "infra",
+   "fn": "gpu",
+   "aliases": [
+    "Triton kernels",
+    "OpenAI Triton"
+   ]
+  },
+  {
+   "id": "nccl-and-collective-communication",
+   "name": "NCCL and collective communication",
+   "cat": "infra",
+   "fn": "gpu",
+   "aliases": [
+    "=NCCL",
+    "collective communication",
+    "=RDMA",
+    "InfiniBand",
+    "=NVLink"
+   ]
+  },
+  {
+   "id": "tpus-and-ai-accelerators",
+   "name": "TPUs and AI accelerators",
+   "cat": "infra",
+   "fn": "gpu",
+   "aliases": [
+    "=TPU",
+    "TPUs",
+    "AI accelerators",
+    "=ASIC",
+    "=NPU",
+    "Trainium",
+    "Inferentia"
+   ]
+  },
+  {
+   "id": "high-performance-computing",
+   "name": "High-performance computing",
+   "cat": "infra",
+   "fn": "gpu",
+   "aliases": [
+    "high-performance computing",
+    "high performance computing",
+    "=HPC",
+    "=MPI",
+    "=Slurm"
+   ]
+  },
+  {
+   "id": "compilers-for-ml",
+   "name": "Compilers for ML",
+   "cat": "infra",
+   "fn": "gpu",
+   "aliases": [
+    "=MLIR",
+    "=XLA",
+    "=TVM",
+    "ML compilers",
+    "compiler optimization",
+    "=LLVM"
+   ]
+  },
+  {
+   "id": "sql",
+   "name": "SQL",
+   "cat": "data",
+   "fn": "sql",
+   "aliases": [
+    "=SQL",
+    "SQL queries"
+   ]
+  },
+  {
+   "id": "apache-spark",
+   "name": "Apache Spark",
+   "cat": "data",
+   "fn": "data-proc",
+   "aliases": [
+    "Apache Spark",
+    "=Spark",
+    "PySpark",
+    "Spark SQL"
+   ]
+  },
+  {
+   "id": "apache-kafka",
+   "name": "Apache Kafka",
+   "cat": "data",
+   "fn": "data-stream",
+   "aliases": [
+    "Kafka",
+    "Apache Kafka"
+   ]
+  },
+  {
+   "id": "apache-flink",
+   "name": "Apache Flink",
+   "cat": "data",
+   "fn": "data-stream",
+   "aliases": [
+    "=Flink",
+    "Apache Flink"
+   ]
+  },
+  {
+   "id": "apache-airflow",
+   "name": "Apache Airflow",
+   "cat": "data",
+   "fn": "orchestration",
+   "aliases": [
+    "Airflow",
+    "Apache Airflow"
+   ]
+  },
+  {
+   "id": "dagster",
+   "name": "Dagster",
+   "cat": "data",
+   "fn": "orchestration",
+   "aliases": [
+    "Dagster"
+   ]
+  },
+  {
+   "id": "prefect",
+   "name": "Prefect",
+   "cat": "data",
+   "fn": "orchestration",
+   "aliases": [
+    "=Prefect"
+   ]
+  },
+  {
+   "id": "dbt",
+   "name": "dbt",
+   "cat": "data",
+   "fn": "data-transform",
+   "aliases": [
+    "=dbt"
+   ]
+  },
+  {
+   "id": "snowflake",
+   "name": "Snowflake",
+   "cat": "data",
+   "fn": "warehouse",
+   "aliases": [
+    "Snowflake"
+   ]
+  },
+  {
+   "id": "bigquery",
+   "name": "BigQuery",
+   "cat": "data",
+   "fn": "warehouse",
+   "aliases": [
+    "BigQuery"
+   ]
+  },
+  {
+   "id": "amazon-redshift",
+   "name": "Amazon Redshift",
+   "cat": "data",
+   "fn": "warehouse",
+   "aliases": [
+    "Redshift"
+   ]
+  },
+  {
+   "id": "data-pipelines",
+   "name": "Data pipelines",
+   "cat": "data",
+   "fn": "data-arch",
+   "aliases": [
+    "data pipelines",
+    "ETL",
+    "ELT",
+    "data ingestion"
+   ]
+  },
+  {
+   "id": "data-lakehouse",
+   "name": "Data lakehouse",
+   "cat": "data",
+   "fn": "data-arch",
+   "aliases": [
+    "lakehouse",
+    "data lake",
+    "Delta Lake",
+    "Apache Iceberg",
+    "=Iceberg"
+   ]
+  },
+  {
+   "id": "data-labeling-and-annotation",
+   "name": "Data labeling and annotation",
+   "cat": "data",
+   "fn": "data-quality",
+   "aliases": [
+    "data labeling",
+    "data labelling",
+    "data annotation",
+    "human annotation"
+   ]
+  },
+  {
+   "id": "aws",
+   "name": "AWS",
+   "cat": "cloud",
+   "fn": "cloud",
+   "aliases": [
+    "=AWS",
+    "Amazon Web Services"
+   ]
+  },
+  {
+   "id": "google-cloud",
+   "name": "Google Cloud",
+   "cat": "cloud",
+   "fn": "cloud",
+   "aliases": [
+    "Google Cloud",
+    "=GCP",
+    "Google Cloud Platform"
+   ]
+  },
+  {
+   "id": "microsoft-azure",
+   "name": "Microsoft Azure",
+   "cat": "cloud",
+   "fn": "cloud",
+   "aliases": [
+    "Azure",
+    "Microsoft Azure"
+   ]
+  },
+  {
+   "id": "kubernetes",
+   "name": "Kubernetes",
+   "cat": "cloud",
+   "fn": "containers",
+   "aliases": [
+    "Kubernetes",
+    "=K8s",
+    "=EKS",
+    "=GKE",
+    "=AKS"
+   ]
+  },
+  {
+   "id": "docker",
+   "name": "Docker",
+   "cat": "cloud",
+   "fn": "containers",
+   "aliases": [
+    "Docker",
+    "containerization"
+   ]
+  },
+  {
+   "id": "terraform",
+   "name": "Terraform",
+   "cat": "cloud",
+   "fn": "iac",
+   "aliases": [
+    "Terraform"
+   ]
+  },
+  {
+   "id": "ci-cd",
+   "name": "CI/CD",
+   "cat": "cloud",
+   "fn": "devops",
+   "aliases": [
+    "=CI/CD",
+    "continuous integration",
+    "continuous delivery",
+    "GitHub Actions",
+    "Jenkins"
+   ]
+  },
+  {
+   "id": "apis-and-microservices",
+   "name": "APIs and microservices",
+   "cat": "cloud",
+   "fn": "backend",
+   "aliases": [
+    "REST APIs",
+    "RESTful",
+    "microservices",
+    "gRPC",
+    "FastAPI",
+    "Flask"
+   ]
+  },
+  {
+   "id": "python",
+   "name": "Python",
+   "cat": "lang",
+   "fn": "lang",
+   "aliases": [
+    "Python"
+   ]
+  },
+  {
+   "id": "cpp",
+   "name": "C++",
+   "cat": "lang",
+   "fn": "lang",
+   "aliases": [
+    "C++"
+   ]
+  },
+  {
+   "id": "rust",
+   "name": "Rust",
+   "cat": "lang",
+   "fn": "lang",
+   "aliases": [
+    "=Rust"
+   ]
+  },
+  {
+   "id": "java",
+   "name": "Java",
+   "cat": "lang",
+   "fn": "lang",
+   "aliases": [
+    "=Java"
+   ]
+  },
+  {
+   "id": "scala",
+   "name": "Scala",
+   "cat": "lang",
+   "fn": "lang",
+   "aliases": [
+    "=Scala"
+   ]
+  },
+  {
+   "id": "go",
+   "name": "Go",
+   "cat": "lang",
+   "fn": "lang",
+   "aliases": [
+    "Golang",
+    "=Go,",
+    "=Go/",
+    "=/Go",
+    "=, Go",
+    "=Go or",
+    "=or Go",
+    "=and Go",
+    "=Go and",
+    "=Go ("
+   ]
+  },
+  {
+   "id": "r",
+   "name": "R",
+   "cat": "lang",
+   "fn": "lang",
+   "aliases": [
+    "=R programming",
+    "=R,",
+    "=R or",
+    "or R"
+   ]
+  },
+  {
+   "id": "julia",
+   "name": "Julia",
+   "cat": "lang",
+   "fn": "lang",
+   "aliases": [
+    "=Julia"
+   ]
+  },
+  {
+   "id": "typescript-javascript",
+   "name": "TypeScript / JavaScript",
+   "cat": "lang",
+   "fn": "lang",
+   "aliases": [
+    "TypeScript",
+    "JavaScript",
+    "Node.js"
+   ]
+  },
+  {
+   "id": "published-research",
+   "name": "Published research",
+   "cat": "research",
+   "fn": "research",
+   "aliases": [
+    "publications",
+    "published research",
+    "peer-reviewed",
+    "first-author",
+    "first author",
+    "research track record"
+   ]
+  },
+  {
+   "id": "top-ml-venues",
+   "name": "Top ML venues",
+   "cat": "research",
+   "fn": "research",
+   "aliases": [
+    "NeurIPS",
+    "=ICML",
+    "=ICLR",
+    "=CVPR",
+    "=ACL",
+    "=EMNLP",
+    "=ICCV",
+    "=ECCV",
+    "=KDD",
+    "AAAI"
+   ]
+  },
+  {
+   "id": "novel-model-architectures",
+   "name": "Novel model architectures",
+   "cat": "research",
+   "fn": "research",
+   "aliases": [
+    "novel architectures",
+    "model architecture research",
+    "architecture research"
+   ]
+  },
+  {
+   "id": "scaling-laws",
+   "name": "Scaling laws",
+   "cat": "research",
+   "fn": "research",
+   "aliases": [
+    "scaling laws"
+   ]
+  },
+  {
+   "id": "interpretability",
+   "name": "Interpretability",
+   "cat": "research",
+   "fn": "research",
+   "aliases": [
+    "interpretability",
+    "mechanistic interpretability",
+    "explainable AI",
+    "=XAI",
+    "=SHAP",
+    "model explainability"
+   ]
+  },
+  {
+   "id": "alignment-research",
+   "name": "Alignment research",
+   "cat": "research",
+   "fn": "research",
+   "aliases": [
+    "AI alignment",
+    "alignment research"
+   ]
+  },
+  {
+   "id": "responsible-ai",
+   "name": "Responsible AI",
+   "cat": "gov",
+   "fn": "gov",
+   "aliases": [
+    "responsible AI",
+    "ethical AI",
+    "AI ethics",
+    "trustworthy AI",
+    "algorithmic fairness",
+    "bias mitigation"
+   ]
+  },
+  {
+   "id": "ai-governance",
+   "name": "AI governance",
+   "cat": "gov",
+   "fn": "gov",
+   "aliases": [
+    "AI governance",
+    "model governance",
+    "AI policy",
+    "AI risk management",
+    "model risk management"
+   ]
+  },
+  {
+   "id": "ai-regulation-and-standards",
+   "name": "AI regulation and standards",
+   "cat": "gov",
+   "fn": "gov",
+   "aliases": [
+    "EU AI Act",
+    "=AI Act",
+    "NIST AI RMF",
+    "ISO 42001",
+    "ISO/IEC 42001",
+    "AI regulation"
+   ]
+  },
+  {
+   "id": "ai-safety",
+   "name": "AI safety",
+   "cat": "gov",
+   "fn": "gov",
+   "aliases": [
+    "AI safety",
+    "model safety",
+    "frontier safety",
+    "safety evaluations"
+   ]
+  },
+  {
+   "id": "red-teaming",
+   "name": "Red teaming",
+   "cat": "gov",
+   "fn": "gov",
+   "aliases": [
+    "red teaming",
+    "red-teaming",
+    "adversarial testing"
+   ]
+  },
+  {
+   "id": "privacy-preserving-ml",
+   "name": "Privacy-preserving ML",
+   "cat": "gov",
+   "fn": "gov",
+   "aliases": [
+    "differential privacy",
+    "privacy-preserving",
+    "privacy preserving"
+   ]
+  },
+  {
+   "id": "ai-product-management",
+   "name": "AI product management",
+   "cat": "product",
+   "fn": "product",
+   "aliases": [
+    "AI product management",
+    "AI product manager",
+    "ML product",
+    "AI products",
+    "product management for AI"
+   ]
+  },
+  {
+   "id": "ai-strategy",
+   "name": "AI strategy",
+   "cat": "product",
+   "fn": "product",
+   "aliases": [
+    "AI strategy",
+    "AI transformation",
+    "AI roadmap",
+    "AI adoption",
+    "AI enablement"
+   ]
+  },
+  {
+   "id": "ai-solution-architecture",
+   "name": "AI solution architecture",
+   "cat": "product",
+   "fn": "product",
+   "aliases": [
+    "AI solutions architect",
+    "AI solution architecture",
+    "ML solutions architect",
+    "solution architecture for AI"
+   ]
+  },
+  {
+   "id": "stakeholder-management",
+   "name": "Stakeholder management",
+   "cat": "product",
+   "fn": "product",
+   "aliases": [
+    "stakeholder management",
+    "executive stakeholders"
+   ]
+  },
+  {
+   "id": "use-case-discovery",
+   "name": "Use-case discovery",
+   "cat": "product",
+   "fn": "product",
+   "aliases": [
+    "use case identification",
+    "use-case discovery",
+    "business use cases"
+   ]
+  },
+  {
+   "id": "tableau",
+   "name": "Tableau",
+   "cat": "analytics",
+   "fn": "bi",
+   "aliases": [
+    "Tableau"
+   ]
+  },
+  {
+   "id": "power-bi",
+   "name": "Power BI",
+   "cat": "analytics",
+   "fn": "bi",
+   "aliases": [
+    "Power BI",
+    "PowerBI"
+   ]
+  },
+  {
+   "id": "looker",
+   "name": "Looker",
+   "cat": "analytics",
+   "fn": "bi",
+   "aliases": [
+    "Looker"
+   ]
+  },
+  {
+   "id": "data-visualization",
+   "name": "Data visualization",
+   "cat": "analytics",
+   "fn": "analytics",
+   "aliases": [
+    "data visualization",
+    "data visualisation",
+    "dashboards"
+   ]
+  },
+  {
+   "id": "product-analytics",
+   "name": "Product analytics",
+   "cat": "analytics",
+   "fn": "analytics",
+   "aliases": [
+    "product analytics",
+    "product metrics"
+   ]
+  }
+ ]
+}

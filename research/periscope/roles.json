@@ -1,0 +1,1812 @@
+{
+ "version": "2026-12-12",
+ "families": [
+  {
+   "id": "research-scientist",
+   "name": "Research scientist (AI)",
+   "title_rx": "\\b(research scientist|research fellow|member of technical staff|scientist,? (machine learning|ai|ml|llm|nlp|computer vision))\\b|\\bai researcher\\b|\\bml researcher\\b|\\bresearch (lead|director)\\b.*\\b(ai|ml|llm)\\b",
+   "what": "Designs and runs novel experiments to advance model capabilities and publishes or ships the results."
+  },
+  {
+   "id": "applied-scientist",
+   "name": "Applied scientist",
+   "title_rx": "\\bapplied (ai |ml )?scientist\\b|\\bapplied research\\b",
+   "what": "Adapts research methods to a company's own products and data, from prototype to launch."
+  },
+  {
+   "id": "research-engineer",
+   "name": "Research engineer (AI)",
+   "title_rx": "\\bresearch engineer\\b|\\bai engineer,? research\\b",
+   "what": "Builds the training code, experiments and infrastructure that research teams run on."
+  },
+  {
+   "id": "ml-engineer",
+   "name": "Machine learning engineer",
+   "title_rx": "\\b(machine learning|ml|deep learning)\\b.{0,25}\\bengineer|\\bengineer\\b.{0,25}\\b(machine learning|ml)\\b|\\bmle\\b",
+   "what": "Builds, trains and ships models into production systems."
+  },
+  {
+   "id": "genai-engineer",
+   "name": "Generative AI / LLM engineer",
+   "title_rx": "\\b(gen ?ai|generative ai|llm|large language model|prompt|agentic|ai agents?|rag)\\b.{0,30}\\b(engineer|developer|architect|specialist|lead)\\b",
+   "what": "Builds products on large language models: prompting, retrieval, agents, evaluation."
+  },
+  {
+   "id": "ai-engineer",
+   "name": "AI engineer / AI developer",
+   "title_rx": "\\b(ai|a\\.i\\.|artificial intelligence)\\b.{0,15}\\b(engineer|developer|specialist)\\b",
+   "what": "Builds AI features into software, usually on top of existing models and platforms."
+  },
+  {
+   "id": "data-scientist",
+   "name": "Data scientist",
+   "title_rx": "\\bdata scien(tist|ce)\\b|\\bdecision scientist\\b|\\bquantitative (researcher|analyst)\\b",
+   "what": "Uses statistics and modelling to answer business questions and build predictive models."
+  },
+  {
+   "id": "mlops-engineer",
+   "name": "MLOps / LLMOps engineer",
+   "title_rx": "\\b(ml ?ops|llm ?ops|ai ?ops|ml platform|ml infrastructure|ai platform|model serving|inference)\\b.{0,30}\\b(engineer|architect|lead|developer)\\b|\\b(engineer|developer)\\b.{0,30}\\b(inference|ml infrastructure|ml platform|model serving|ml ?ops|llm ?ops)\\b",
+   "what": "Runs the platform that deploys, monitors and scales models."
+  },
+  {
+   "id": "ai-infra-engineer",
+   "name": "AI infrastructure / GPU engineer",
+   "title_rx": "\\b(gpu|cuda|ai infrastructure|ai infra|accelerator|ml compiler|ai compiler|deep learning (performance|compiler|software)|kernel)\\b.{0,30}\\b(engineer|architect|developer)\\b|\\bhpc engineer\\b",
+   "what": "Works on the hardware and systems layer: GPUs, kernels, compilers and clusters."
+  },
+  {
+   "id": "cv-engineer",
+   "name": "Computer vision engineer",
+   "title_rx": "\\b(computer vision|cv|perception|vision)\\b.{0,15}\\b(engineer|scientist|developer)\\b",
+   "what": "Builds models that understand images and video."
+  },
+  {
+   "id": "nlp-engineer",
+   "name": "NLP / speech engineer",
+   "title_rx": "\\b(nlp|natural language|speech|conversational ai|asr|tts)\\b.{0,15}\\b(engineer|scientist|developer)\\b",
+   "what": "Builds models that understand text or speech."
+  },
+  {
+   "id": "ai-product-manager",
+   "name": "AI product manager",
+   "title_rx": "\\b(ai|ml|machine learning|gen ?ai|generative ai|llm)\\b.{0,25}\\bproduct (manager|lead|owner|director)\\b|\\bproduct (manager|lead|owner)\\b.{0,25}\\b(ai|ml|machine learning|gen ?ai|llm)\\b",
+   "what": "Decides what AI products to build and steers them to launch."
+  },
+  {
+   "id": "ai-governance",
+   "name": "Responsible AI and governance",
+   "title_rx": "\\b(responsible ai|ai governance|ai ethics|ai policy|ai risk|model risk|trust (&|and) safety|ai assurance)\\b",
+   "what": "Sets and checks the rules for safe, fair and compliant AI."
+  },
+  {
+   "id": "ai-safety",
+   "name": "AI safety and alignment",
+   "title_rx": "\\b(ai safety|alignment|interpretability|red team(ing)?|frontier red|safeguards)\\b",
+   "what": "Studies and reduces the risks of advanced AI systems."
+  },
+  {
+   "id": "ai-consultant",
+   "name": "AI consultant / solutions architect",
+   "title_rx": "\\b(ai|ml|gen ?ai|generative ai|data (&|and) ai|artificial intelligence)\\b.{0,30}\\b(consultant|consulting|architect|advisor|solutions|strategy|transformation|manager|director|partner|lead)\\b",
+   "what": "Advises clients or teams on where and how to use AI, and designs the solution."
+  },
+  {
+   "id": "ai-data-engineer",
+   "name": "Data engineer (AI/ML)",
+   "title_rx": "\\bdata engineer\\b|\\banalytics engineer\\b",
+   "what": "Builds the pipelines and platforms that feed models (counted only when the posting asks for AI skills)."
+  }
+ ],
+ "exclude_title_rx": "\\b(sales|account executive|recruit|talent acquisition|marketing|legal counsel|paralegal|accountant|facilities|executive assistant|intern(ship)?\\b.*\\b(marketing|sales))\\b",
+ "locations": {
+  "IN": {
+   "name": "India",
+   "aliases": [
+    "india",
+    "ind"
+   ],
+   "cities": {
+    "Bengaluru": [
+     "bengaluru",
+     "bangalore"
+    ],
+    "Hyderabad": [
+     "hyderabad",
+     "secunderabad"
+    ],
+    "Pune": [
+     "pune"
+    ],
+    "Chennai": [
+     "chennai"
+    ],
+    "Mumbai": [
+     "mumbai",
+     "navi mumbai",
+     "thane"
+    ],
+    "Delhi NCR": [
+     "gurugram",
+     "gurgaon",
+     "noida",
+     "new delhi",
+     "delhi",
+     "greater noida",
+     "faridabad"
+    ],
+    "Kolkata": [
+     "kolkata"
+    ],
+    "Ahmedabad": [
+     "ahmedabad",
+     "gandhinagar"
+    ],
+    "Kochi": [
+     "kochi",
+     "cochin"
+    ],
+    "Coimbatore": [
+     "coimbatore"
+    ],
+    "Thiruvananthapuram": [
+     "thiruvananthapuram",
+     "trivandrum"
+    ],
+    "Jaipur": [
+     "jaipur"
+    ],
+    "Indore": [
+     "indore"
+    ],
+    "Chandigarh": [
+     "chandigarh",
+     "mohali"
+    ],
+    "Mysuru": [
+     "mysuru",
+     "mysore"
+    ],
+    "Bhubaneswar": [
+     "bhubaneswar"
+    ],
+    "Nagpur": [
+     "nagpur"
+    ],
+    "Visakhapatnam": [
+     "visakhapatnam",
+     "vizag"
+    ]
+   },
+   "region": "APAC",
+   "iso3": "IND"
+  },
+  "AE": {
+   "name": "United Arab Emirates",
+   "aliases": [
+    "united arab emirates",
+    "uae",
+    "u.a.e."
+   ],
+   "cities": {
+    "Dubai": [
+     "dubai"
+    ],
+    "Abu Dhabi": [
+     "abu dhabi",
+     "masdar"
+    ],
+    "Sharjah": [
+     "sharjah"
+    ],
+    "Ras Al Khaimah": [
+     "ras al khaimah"
+    ],
+    "Ajman": [
+     "ajman"
+    ]
+   },
+   "region": "Middle East",
+   "iso3": "ARE"
+  },
+  "US": {
+   "name": "United States",
+   "aliases": [
+    "united states",
+    "usa",
+    "u.s.",
+    "us",
+    "united states of america"
+   ],
+   "cities": {
+    "San Francisco Bay Area": [
+     "san francisco",
+     "palo alto",
+     "mountain view",
+     "sunnyvale",
+     "san jose",
+     "menlo park",
+     "santa clara",
+     "redwood city",
+     "cupertino",
+     "oakland",
+     "san mateo",
+     "south san francisco",
+     "foster city",
+     "fremont",
+     "milpitas",
+     "bay area"
+    ],
+    "Seattle": [
+     "seattle",
+     "bellevue",
+     "redmond",
+     "kirkland"
+    ],
+    "New York": [
+     "new york",
+     "nyc",
+     "brooklyn",
+     "jersey city"
+    ],
+    "Boston": [
+     "boston",
+     "cambridge, ma",
+     "cambridge, massachusetts",
+     "waltham",
+     "somerville"
+    ],
+    "Austin": [
+     "austin"
+    ],
+    "Los Angeles": [
+     "los angeles",
+     "santa monica",
+     "culver city",
+     "irvine",
+     "pasadena",
+     "playa vista"
+    ],
+    "San Diego": [
+     "san diego"
+    ],
+    "Chicago": [
+     "chicago"
+    ],
+    "Washington DC area": [
+     "washington, dc",
+     "washington dc",
+     "arlington, va",
+     "reston",
+     "mclean",
+     "herndon",
+     "bethesda",
+     "chantilly",
+     "tysons"
+    ],
+    "Atlanta": [
+     "atlanta"
+    ],
+    "Dallas": [
+     "dallas",
+     "plano",
+     "irving",
+     "fort worth",
+     "frisco"
+    ],
+    "Houston": [
+     "houston"
+    ],
+    "Denver": [
+     "denver",
+     "boulder"
+    ],
+    "Raleigh-Durham": [
+     "raleigh",
+     "durham",
+     "cary",
+     "research triangle"
+    ],
+    "Pittsburgh": [
+     "pittsburgh"
+    ],
+    "Philadelphia": [
+     "philadelphia"
+    ],
+    "Miami": [
+     "miami"
+    ],
+    "Phoenix": [
+     "phoenix",
+     "scottsdale",
+     "tempe",
+     "chandler"
+    ],
+    "Portland": [
+     "portland, or",
+     "hillsboro",
+     "beaverton"
+    ],
+    "Salt Lake City": [
+     "salt lake city",
+     "lehi",
+     "draper"
+    ],
+    "Minneapolis": [
+     "minneapolis"
+    ],
+    "Detroit": [
+     "detroit",
+     "ann arbor",
+     "dearborn"
+    ],
+    "Charlotte": [
+     "charlotte"
+    ],
+    "Columbus": [
+     "columbus"
+    ],
+    "Nashville": [
+     "nashville"
+    ],
+    "Remote (US)": [
+     "remote - us",
+     "remote, us",
+     "remote us",
+     "us remote",
+     "remote (us)",
+     "remote, united states",
+     "united states (remote)",
+     "remote - united states",
+     "us-remote"
+    ]
+   },
+   "states": [
+    "alabama",
+    "alaska",
+    "arizona",
+    "arkansas",
+    "california",
+    "colorado",
+    "connecticut",
+    "delaware",
+    "florida",
+    "georgia",
+    "hawaii",
+    "idaho",
+    "illinois",
+    "indiana",
+    "iowa",
+    "kansas",
+    "kentucky",
+    "louisiana",
+    "maine",
+    "maryland",
+    "massachusetts",
+    "michigan",
+    "minnesota",
+    "mississippi",
+    "missouri",
+    "montana",
+    "nebraska",
+    "nevada",
+    "new hampshire",
+    "new jersey",
+    "new mexico",
+    "new york",
+    "north carolina",
+    "north dakota",
+    "ohio",
+    "oklahoma",
+    "oregon",
+    "pennsylvania",
+    "rhode island",
+    "south carolina",
+    "south dakota",
+    "tennessee",
+    "texas",
+    "utah",
+    "vermont",
+    "virginia",
+    "washington",
+    "west virginia",
+    "wisconsin",
+    "wyoming"
+   ],
+   "state_codes": [
+    "AL",
+    "AK",
+    "AZ",
+    "AR",
+    "CA",
+    "CO",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "HI",
+    "ID",
+    "IL",
+    "IN",
+    "IA",
+    "KS",
+    "KY",
+    "LA",
+    "ME",
+    "MD",
+    "MA",
+    "MI",
+    "MN",
+    "MS",
+    "MO",
+    "MT",
+    "NE",
+    "NV",
+    "NH",
+    "NJ",
+    "NM",
+    "NY",
+    "NC",
+    "ND",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "RI",
+    "SC",
+    "SD",
+    "TN",
+    "TX",
+    "UT",
+    "VT",
+    "VA",
+    "WA",
+    "WV",
+    "WI",
+    "WY",
+    "DC"
+   ],
+   "region": "Americas",
+   "iso3": "USA"
+  },
+  "GB": {
+   "name": "United Kingdom",
+   "region": "Europe",
+   "iso3": "GBR",
+   "aliases": [
+    "united kingdom",
+    "uk",
+    "u.k.",
+    "great britain",
+    "england",
+    "scotland",
+    "wales",
+    "northern ireland"
+   ],
+   "cities": {
+    "London": [
+     "london"
+    ],
+    "Cambridge (UK)": [
+     "cambridge"
+    ],
+    "Oxford": [
+     "oxford"
+    ],
+    "Manchester": [
+     "manchester"
+    ],
+    "Edinburgh": [
+     "edinburgh"
+    ],
+    "Bristol": [
+     "bristol"
+    ],
+    "Birmingham (UK)": [
+     "birmingham"
+    ],
+    "Leeds": [
+     "leeds"
+    ],
+    "Glasgow": [
+     "glasgow"
+    ],
+    "Belfast": [
+     "belfast"
+    ],
+    "Reading": [
+     "reading, berkshire",
+     "reading, uk",
+     "reading, england"
+    ],
+    "Newcastle": [
+     "newcastle upon tyne"
+    ],
+    "Milton Keynes": [
+     "milton keynes"
+    ],
+    "Sheffield": [
+     "sheffield"
+    ],
+    "Nottingham": [
+     "nottingham"
+    ]
+   }
+  },
+  "IE": {
+   "name": "Ireland",
+   "region": "Europe",
+   "iso3": "IRL",
+   "aliases": [
+    "ireland",
+    "republic of ireland",
+    "éire"
+   ],
+   "cities": {
+    "Dublin": [
+     "dublin"
+    ],
+    "Cork": [
+     "cork"
+    ],
+    "Galway": [
+     "galway"
+    ],
+    "Limerick": [
+     "limerick"
+    ]
+   }
+  },
+  "DE": {
+   "name": "Germany",
+   "region": "Europe",
+   "iso3": "DEU",
+   "aliases": [
+    "germany",
+    "deutschland"
+   ],
+   "cities": {
+    "Berlin": [
+     "berlin"
+    ],
+    "Munich": [
+     "munich",
+     "münchen",
+     "muenchen"
+    ],
+    "Frankfurt": [
+     "frankfurt"
+    ],
+    "Hamburg": [
+     "hamburg"
+    ],
+    "Stuttgart": [
+     "stuttgart"
+    ],
+    "Cologne": [
+     "cologne",
+     "köln",
+     "koeln"
+    ],
+    "Düsseldorf": [
+     "düsseldorf",
+     "dusseldorf",
+     "duesseldorf"
+    ],
+    "Walldorf": [
+     "walldorf"
+    ],
+    "Karlsruhe": [
+     "karlsruhe"
+    ],
+    "Heidelberg": [
+     "heidelberg"
+    ],
+    "Nuremberg": [
+     "nuremberg",
+     "nürnberg",
+     "nuernberg"
+    ],
+    "Leipzig": [
+     "leipzig"
+    ],
+    "Dresden": [
+     "dresden"
+    ],
+    "Hanover": [
+     "hanover, germany",
+     "hannover"
+    ],
+    "Bonn": [
+     "bonn"
+    ],
+    "Eschborn": [
+     "eschborn"
+    ]
+   }
+  },
+  "FR": {
+   "name": "France",
+   "region": "Europe",
+   "iso3": "FRA",
+   "aliases": [
+    "france"
+   ],
+   "cities": {
+    "Paris": [
+     "paris",
+     "la défense",
+     "la defense",
+     "issy-les-moulineaux",
+     "neuilly-sur-seine",
+     "courbevoie",
+     "puteaux",
+     "saclay"
+    ],
+    "Lyon": [
+     "lyon"
+    ],
+    "Grenoble": [
+     "grenoble"
+    ],
+    "Toulouse": [
+     "toulouse"
+    ],
+    "Sophia Antipolis": [
+     "sophia antipolis",
+     "sophia-antipolis"
+    ],
+    "Marseille": [
+     "marseille"
+    ],
+    "Lille": [
+     "lille"
+    ],
+    "Nantes": [
+     "nantes"
+    ],
+    "Bordeaux": [
+     "bordeaux"
+    ],
+    "Rennes": [
+     "rennes"
+    ]
+   }
+  },
+  "NL": {
+   "name": "Netherlands",
+   "region": "Europe",
+   "iso3": "NLD",
+   "aliases": [
+    "netherlands",
+    "the netherlands",
+    "holland"
+   ],
+   "cities": {
+    "Amsterdam": [
+     "amsterdam",
+     "amstelveen"
+    ],
+    "Rotterdam": [
+     "rotterdam"
+    ],
+    "The Hague": [
+     "the hague",
+     "den haag"
+    ],
+    "Eindhoven": [
+     "eindhoven",
+     "veldhoven"
+    ],
+    "Utrecht": [
+     "utrecht"
+    ],
+    "Delft": [
+     "delft"
+    ]
+   }
+  },
+  "BE": {
+   "name": "Belgium",
+   "region": "Europe",
+   "iso3": "BEL",
+   "aliases": [
+    "belgium",
+    "belgique",
+    "belgië"
+   ],
+   "cities": {
+    "Brussels": [
+     "brussels",
+     "bruxelles",
+     "brussel",
+     "zaventem",
+     "diegem"
+    ],
+    "Antwerp": [
+     "antwerp",
+     "antwerpen"
+    ],
+    "Ghent": [
+     "ghent",
+     "gent"
+    ],
+    "Leuven": [
+     "leuven"
+    ]
+   }
+  },
+  "LU": {
+   "name": "Luxembourg",
+   "region": "Europe",
+   "iso3": "LUX",
+   "aliases": [
+    "luxembourg"
+   ],
+   "cities": {
+    "Luxembourg": [
+     "luxembourg"
+    ]
+   }
+  },
+  "CH": {
+   "name": "Switzerland",
+   "region": "Europe",
+   "iso3": "CHE",
+   "aliases": [
+    "switzerland",
+    "schweiz",
+    "suisse",
+    "svizzera"
+   ],
+   "cities": {
+    "Zurich": [
+     "zurich",
+     "zürich"
+    ],
+    "Geneva": [
+     "geneva",
+     "genève",
+     "geneve"
+    ],
+    "Basel": [
+     "basel"
+    ],
+    "Lausanne": [
+     "lausanne"
+    ],
+    "Bern": [
+     "bern"
+    ],
+    "Zug": [
+     "zug"
+    ]
+   }
+  },
+  "AT": {
+   "name": "Austria",
+   "region": "Europe",
+   "iso3": "AUT",
+   "aliases": [
+    "austria",
+    "österreich"
+   ],
+   "cities": {
+    "Vienna": [
+     "vienna",
+     "wien"
+    ],
+    "Graz": [
+     "graz"
+    ],
+    "Linz": [
+     "linz"
+    ]
+   }
+  },
+  "ES": {
+   "name": "Spain",
+   "region": "Europe",
+   "iso3": "ESP",
+   "aliases": [
+    "spain",
+    "españa",
+    "espana"
+   ],
+   "cities": {
+    "Madrid": [
+     "madrid"
+    ],
+    "Barcelona": [
+     "barcelona"
+    ],
+    "Valencia": [
+     "valencia, spain",
+     "valència"
+    ],
+    "Málaga": [
+     "málaga",
+     "malaga"
+    ],
+    "Seville": [
+     "seville",
+     "sevilla"
+    ],
+    "Bilbao": [
+     "bilbao"
+    ]
+   }
+  },
+  "PT": {
+   "name": "Portugal",
+   "region": "Europe",
+   "iso3": "PRT",
+   "aliases": [
+    "portugal"
+   ],
+   "cities": {
+    "Lisbon": [
+     "lisbon",
+     "lisboa"
+    ],
+    "Porto": [
+     "porto"
+    ],
+    "Braga": [
+     "braga"
+    ]
+   }
+  },
+  "IT": {
+   "name": "Italy",
+   "region": "Europe",
+   "iso3": "ITA",
+   "aliases": [
+    "italy",
+    "italia"
+   ],
+   "cities": {
+    "Milan": [
+     "milan",
+     "milano"
+    ],
+    "Rome": [
+     "rome, italy",
+     "roma"
+    ],
+    "Turin": [
+     "turin",
+     "torino"
+    ],
+    "Bologna": [
+     "bologna"
+    ],
+    "Naples": [
+     "naples, italy",
+     "napoli"
+    ]
+   }
+  },
+  "SE": {
+   "name": "Sweden",
+   "region": "Europe",
+   "iso3": "SWE",
+   "aliases": [
+    "sweden",
+    "sverige"
+   ],
+   "cities": {
+    "Stockholm": [
+     "stockholm"
+    ],
+    "Gothenburg": [
+     "gothenburg",
+     "göteborg",
+     "goteborg"
+    ],
+    "Malmö": [
+     "malmö",
+     "malmo"
+    ],
+    "Lund": [
+     "lund"
+    ]
+   }
+  },
+  "NO": {
+   "name": "Norway",
+   "region": "Europe",
+   "iso3": "NOR",
+   "aliases": [
+    "norway",
+    "norge"
+   ],
+   "cities": {
+    "Oslo": [
+     "oslo"
+    ],
+    "Bergen": [
+     "bergen"
+    ],
+    "Trondheim": [
+     "trondheim"
+    ]
+   }
+  },
+  "DK": {
+   "name": "Denmark",
+   "region": "Europe",
+   "iso3": "DNK",
+   "aliases": [
+    "denmark",
+    "danmark"
+   ],
+   "cities": {
+    "Copenhagen": [
+     "copenhagen",
+     "københavn",
+     "kobenhavn"
+    ],
+    "Aarhus": [
+     "aarhus"
+    ]
+   }
+  },
+  "FI": {
+   "name": "Finland",
+   "region": "Europe",
+   "iso3": "FIN",
+   "aliases": [
+    "finland",
+    "suomi"
+   ],
+   "cities": {
+    "Helsinki": [
+     "helsinki"
+    ],
+    "Espoo": [
+     "espoo"
+    ],
+    "Tampere": [
+     "tampere"
+    ],
+    "Oulu": [
+     "oulu"
+    ]
+   }
+  },
+  "IS": {
+   "name": "Iceland",
+   "region": "Europe",
+   "iso3": "ISL",
+   "aliases": [
+    "iceland"
+   ],
+   "cities": {
+    "Reykjavik": [
+     "reykjavik",
+     "reykjavík"
+    ]
+   }
+  },
+  "PL": {
+   "name": "Poland",
+   "region": "Europe",
+   "iso3": "POL",
+   "aliases": [
+    "poland",
+    "polska"
+   ],
+   "cities": {
+    "Warsaw": [
+     "warsaw",
+     "warszawa"
+    ],
+    "Kraków": [
+     "krakow",
+     "kraków",
+     "cracow"
+    ],
+    "Wrocław": [
+     "wroclaw",
+     "wrocław"
+    ],
+    "Gdańsk": [
+     "gdansk",
+     "gdańsk",
+     "gdynia",
+     "sopot"
+    ],
+    "Poznań": [
+     "poznan",
+     "poznań"
+    ],
+    "Łódź": [
+     "lodz",
+     "łódź"
+    ],
+    "Katowice": [
+     "katowice"
+    ]
+   }
+  },
+  "CZ": {
+   "name": "Czechia",
+   "region": "Europe",
+   "iso3": "CZE",
+   "aliases": [
+    "czechia",
+    "czech republic"
+   ],
+   "cities": {
+    "Prague": [
+     "prague",
+     "praha"
+    ],
+    "Brno": [
+     "brno"
+    ]
+   }
+  },
+  "SK": {
+   "name": "Slovakia",
+   "region": "Europe",
+   "iso3": "SVK",
+   "aliases": [
+    "slovakia",
+    "slovak republic"
+   ],
+   "cities": {
+    "Bratislava": [
+     "bratislava"
+    ],
+    "Košice": [
+     "košice",
+     "kosice"
+    ]
+   }
+  },
+  "HU": {
+   "name": "Hungary",
+   "region": "Europe",
+   "iso3": "HUN",
+   "aliases": [
+    "hungary"
+   ],
+   "cities": {
+    "Budapest": [
+     "budapest"
+    ],
+    "Debrecen": [
+     "debrecen"
+    ]
+   }
+  },
+  "RO": {
+   "name": "Romania",
+   "region": "Europe",
+   "iso3": "ROU",
+   "aliases": [
+    "romania"
+   ],
+   "cities": {
+    "Bucharest": [
+     "bucharest",
+     "bucurești",
+     "bucuresti"
+    ],
+    "Cluj-Napoca": [
+     "cluj"
+    ],
+    "Iași": [
+     "iasi",
+     "iași"
+    ],
+    "Timișoara": [
+     "timisoara",
+     "timișoara"
+    ],
+    "Brașov": [
+     "brasov",
+     "brașov"
+    ]
+   }
+  },
+  "BG": {
+   "name": "Bulgaria",
+   "region": "Europe",
+   "iso3": "BGR",
+   "aliases": [
+    "bulgaria"
+   ],
+   "cities": {
+    "Sofia": [
+     "sofia"
+    ],
+    "Plovdiv": [
+     "plovdiv"
+    ]
+   }
+  },
+  "GR": {
+   "name": "Greece",
+   "region": "Europe",
+   "iso3": "GRC",
+   "aliases": [
+    "greece",
+    "hellas"
+   ],
+   "cities": {
+    "Athens": [
+     "athens, greece",
+     "athina"
+    ],
+    "Thessaloniki": [
+     "thessaloniki"
+    ]
+   }
+  },
+  "HR": {
+   "name": "Croatia",
+   "region": "Europe",
+   "iso3": "HRV",
+   "aliases": [
+    "croatia",
+    "hrvatska"
+   ],
+   "cities": {
+    "Zagreb": [
+     "zagreb"
+    ]
+   }
+  },
+  "SI": {
+   "name": "Slovenia",
+   "region": "Europe",
+   "iso3": "SVN",
+   "aliases": [
+    "slovenia"
+   ],
+   "cities": {
+    "Ljubljana": [
+     "ljubljana"
+    ]
+   }
+  },
+  "RS": {
+   "name": "Serbia",
+   "region": "Europe",
+   "iso3": "SRB",
+   "aliases": [
+    "serbia"
+   ],
+   "cities": {
+    "Belgrade": [
+     "belgrade",
+     "beograd"
+    ],
+    "Novi Sad": [
+     "novi sad"
+    ]
+   }
+  },
+  "BA": {
+   "name": "Bosnia and Herzegovina",
+   "region": "Europe",
+   "iso3": "BIH",
+   "aliases": [
+    "bosnia and herzegovina",
+    "bosnia"
+   ],
+   "cities": {
+    "Sarajevo": [
+     "sarajevo"
+    ]
+   }
+  },
+  "ME": {
+   "name": "Montenegro",
+   "region": "Europe",
+   "iso3": "MNE",
+   "aliases": [
+    "montenegro"
+   ],
+   "cities": {
+    "Podgorica": [
+     "podgorica"
+    ]
+   }
+  },
+  "MK": {
+   "name": "North Macedonia",
+   "region": "Europe",
+   "iso3": "MKD",
+   "aliases": [
+    "north macedonia",
+    "macedonia"
+   ],
+   "cities": {
+    "Skopje": [
+     "skopje"
+    ]
+   }
+  },
+  "AL": {
+   "name": "Albania",
+   "region": "Europe",
+   "iso3": "ALB",
+   "aliases": [
+    "albania"
+   ],
+   "cities": {
+    "Tirana": [
+     "tirana"
+    ]
+   }
+  },
+  "MD": {
+   "name": "Moldova",
+   "region": "Europe",
+   "iso3": "MDA",
+   "aliases": [
+    "moldova"
+   ],
+   "cities": {
+    "Chișinău": [
+     "chisinau",
+     "chișinău"
+    ]
+   }
+  },
+  "EE": {
+   "name": "Estonia",
+   "region": "Europe",
+   "iso3": "EST",
+   "aliases": [
+    "estonia"
+   ],
+   "cities": {
+    "Tallinn": [
+     "tallinn"
+    ],
+    "Tartu": [
+     "tartu"
+    ]
+   }
+  },
+  "LV": {
+   "name": "Latvia",
+   "region": "Europe",
+   "iso3": "LVA",
+   "aliases": [
+    "latvia"
+   ],
+   "cities": {
+    "Riga": [
+     "riga"
+    ]
+   }
+  },
+  "LT": {
+   "name": "Lithuania",
+   "region": "Europe",
+   "iso3": "LTU",
+   "aliases": [
+    "lithuania"
+   ],
+   "cities": {
+    "Vilnius": [
+     "vilnius"
+    ],
+    "Kaunas": [
+     "kaunas"
+    ]
+   }
+  },
+  "UA": {
+   "name": "Ukraine",
+   "region": "Europe",
+   "iso3": "UKR",
+   "aliases": [
+    "ukraine"
+   ],
+   "cities": {
+    "Kyiv": [
+     "kyiv",
+     "kiev"
+    ],
+    "Lviv": [
+     "lviv"
+    ],
+    "Kharkiv": [
+     "kharkiv"
+    ]
+   }
+  },
+  "CY": {
+   "name": "Cyprus",
+   "region": "Europe",
+   "iso3": "CYP",
+   "aliases": [
+    "cyprus"
+   ],
+   "cities": {
+    "Limassol": [
+     "limassol"
+    ],
+    "Nicosia": [
+     "nicosia"
+    ]
+   }
+  },
+  "MT": {
+   "name": "Malta",
+   "region": "Europe",
+   "iso3": "MLT",
+   "aliases": [
+    "malta"
+   ],
+   "cities": {
+    "Valletta": [
+     "valletta",
+     "sliema",
+     "st julian's",
+     "st. julian's"
+    ]
+   }
+  },
+  "TR": {
+   "name": "Türkiye",
+   "region": "Europe",
+   "iso3": "TUR",
+   "aliases": [
+    "türkiye",
+    "turkiye",
+    "turkey"
+   ],
+   "cities": {
+    "Istanbul": [
+     "istanbul",
+     "i̇stanbul"
+    ],
+    "Ankara": [
+     "ankara"
+    ],
+    "Izmir": [
+     "izmir",
+     "i̇zmir"
+    ]
+   }
+  },
+  "SG": {
+   "name": "Singapore",
+   "region": "APAC",
+   "iso3": "SGP",
+   "aliases": [
+    "singapore"
+   ],
+   "cities": {
+    "Singapore": [
+     "singapore"
+    ]
+   }
+  },
+  "AU": {
+   "name": "Australia",
+   "region": "APAC",
+   "iso3": "AUS",
+   "aliases": [
+    "australia"
+   ],
+   "cities": {
+    "Sydney": [
+     "sydney",
+     "north sydney"
+    ],
+    "Melbourne": [
+     "melbourne"
+    ],
+    "Brisbane": [
+     "brisbane"
+    ],
+    "Perth": [
+     "perth, wa",
+     "perth, western australia",
+     "perth, australia"
+    ],
+    "Canberra": [
+     "canberra"
+    ],
+    "Adelaide": [
+     "adelaide"
+    ]
+   }
+  },
+  "NZ": {
+   "name": "New Zealand",
+   "region": "APAC",
+   "iso3": "NZL",
+   "aliases": [
+    "new zealand",
+    "aotearoa"
+   ],
+   "cities": {
+    "Auckland": [
+     "auckland"
+    ],
+    "Wellington": [
+     "wellington"
+    ],
+    "Christchurch": [
+     "christchurch"
+    ]
+   }
+  },
+  "JP": {
+   "name": "Japan",
+   "region": "APAC",
+   "iso3": "JPN",
+   "aliases": [
+    "japan"
+   ],
+   "cities": {
+    "Tokyo": [
+     "tokyo",
+     "minato-ku",
+     "shibuya",
+     "chiyoda"
+    ],
+    "Osaka": [
+     "osaka"
+    ],
+    "Kyoto": [
+     "kyoto"
+    ],
+    "Yokohama": [
+     "yokohama"
+    ],
+    "Fukuoka": [
+     "fukuoka"
+    ],
+    "Nagoya": [
+     "nagoya"
+    ]
+   }
+  },
+  "KR": {
+   "name": "South Korea",
+   "region": "APAC",
+   "iso3": "KOR",
+   "aliases": [
+    "south korea",
+    "republic of korea",
+    "korea, republic of",
+    "korea"
+   ],
+   "cities": {
+    "Seoul": [
+     "seoul"
+    ],
+    "Seongnam (Pangyo)": [
+     "pangyo",
+     "seongnam",
+     "bundang"
+    ],
+    "Suwon": [
+     "suwon"
+    ],
+    "Busan": [
+     "busan"
+    ]
+   }
+  },
+  "CN": {
+   "name": "China",
+   "region": "APAC",
+   "iso3": "CHN",
+   "aliases": [
+    "china",
+    "mainland china",
+    "people's republic of china",
+    "prc"
+   ],
+   "cities": {
+    "Beijing": [
+     "beijing"
+    ],
+    "Shanghai": [
+     "shanghai"
+    ],
+    "Shenzhen": [
+     "shenzhen"
+    ],
+    "Hangzhou": [
+     "hangzhou"
+    ],
+    "Guangzhou": [
+     "guangzhou"
+    ],
+    "Chengdu": [
+     "chengdu"
+    ],
+    "Suzhou": [
+     "suzhou"
+    ],
+    "Nanjing": [
+     "nanjing"
+    ],
+    "Wuhan": [
+     "wuhan"
+    ],
+    "Xi'an": [
+     "xi'an",
+     "xian"
+    ]
+   }
+  },
+  "HK": {
+   "name": "Hong Kong",
+   "region": "APAC",
+   "iso3": "HKG",
+   "aliases": [
+    "hong kong",
+    "hong kong sar"
+   ],
+   "cities": {
+    "Hong Kong": [
+     "hong kong",
+     "kowloon"
+    ]
+   }
+  },
+  "TW": {
+   "name": "Taiwan",
+   "region": "APAC",
+   "iso3": "TWN",
+   "aliases": [
+    "taiwan"
+   ],
+   "cities": {
+    "Taipei": [
+     "taipei"
+    ],
+    "Hsinchu": [
+     "hsinchu"
+    ],
+    "Taichung": [
+     "taichung"
+    ],
+    "Kaohsiung": [
+     "kaohsiung"
+    ]
+   }
+  },
+  "MY": {
+   "name": "Malaysia",
+   "region": "APAC",
+   "iso3": "MYS",
+   "aliases": [
+    "malaysia"
+   ],
+   "cities": {
+    "Kuala Lumpur": [
+     "kuala lumpur",
+     "petaling jaya",
+     "cyberjaya",
+     "selangor"
+    ],
+    "Penang": [
+     "penang",
+     "george town"
+    ],
+    "Johor Bahru": [
+     "johor bahru"
+    ]
+   }
+  },
+  "ID": {
+   "name": "Indonesia",
+   "region": "APAC",
+   "iso3": "IDN",
+   "aliases": [
+    "indonesia"
+   ],
+   "cities": {
+    "Jakarta": [
+     "jakarta",
+     "tangerang"
+    ],
+    "Bandung": [
+     "bandung"
+    ],
+    "Surabaya": [
+     "surabaya"
+    ],
+    "Bali": [
+     "bali",
+     "denpasar"
+    ]
+   }
+  },
+  "TH": {
+   "name": "Thailand",
+   "region": "APAC",
+   "iso3": "THA",
+   "aliases": [
+    "thailand"
+   ],
+   "cities": {
+    "Bangkok": [
+     "bangkok"
+    ],
+    "Chiang Mai": [
+     "chiang mai"
+    ]
+   }
+  },
+  "VN": {
+   "name": "Vietnam",
+   "region": "APAC",
+   "iso3": "VNM",
+   "aliases": [
+    "vietnam",
+    "viet nam"
+   ],
+   "cities": {
+    "Ho Chi Minh City": [
+     "ho chi minh",
+     "hcmc",
+     "saigon"
+    ],
+    "Hanoi": [
+     "hanoi",
+     "ha noi"
+    ],
+    "Da Nang": [
+     "da nang",
+     "danang"
+    ]
+   }
+  },
+  "PH": {
+   "name": "Philippines",
+   "region": "APAC",
+   "iso3": "PHL",
+   "aliases": [
+    "philippines"
+   ],
+   "cities": {
+    "Metro Manila": [
+     "manila",
+     "makati",
+     "taguig",
+     "pasig",
+     "quezon city",
+     "mandaluyong",
+     "bonifacio global city",
+     "ortigas",
+     "alabang"
+    ],
+    "Cebu": [
+     "cebu"
+    ],
+    "Clark": [
+     "clark, pampanga",
+     "pampanga"
+    ]
+   }
+  },
+  "BD": {
+   "name": "Bangladesh",
+   "region": "APAC",
+   "iso3": "BGD",
+   "aliases": [
+    "bangladesh"
+   ],
+   "cities": {
+    "Dhaka": [
+     "dhaka"
+    ]
+   }
+  },
+  "LK": {
+   "name": "Sri Lanka",
+   "region": "APAC",
+   "iso3": "LKA",
+   "aliases": [
+    "sri lanka"
+   ],
+   "cities": {
+    "Colombo": [
+     "colombo"
+    ]
+   }
+  },
+  "PK": {
+   "name": "Pakistan",
+   "region": "APAC",
+   "iso3": "PAK",
+   "aliases": [
+    "pakistan"
+   ],
+   "cities": {
+    "Karachi": [
+     "karachi"
+    ],
+    "Lahore": [
+     "lahore"
+    ],
+    "Islamabad": [
+     "islamabad",
+     "rawalpindi"
+    ]
+   }
+  },
+  "NP": {
+   "name": "Nepal",
+   "region": "APAC",
+   "iso3": "NPL",
+   "aliases": [
+    "nepal"
+   ],
+   "cities": {
+    "Kathmandu": [
+     "kathmandu"
+    ]
+   }
+  }
+ },
+ "outside": [
+  "canada",
+  "ontario",
+  "quebec",
+  "québec",
+  "british columbia",
+  "alberta",
+  "toronto",
+  "vancouver",
+  "montreal",
+  "montréal",
+  "ottawa",
+  "calgary",
+  "waterloo, on",
+  "mexico",
+  "méxico",
+  "brazil",
+  "brasil",
+  "são paulo",
+  "sao paulo",
+  "argentina",
+  "buenos aires",
+  "caba",
+  "chile",
+  "santiago",
+  "colombia",
+  "bogotá",
+  "bogota",
+  "peru",
+  "costa rica",
+  "uruguay",
+  "puerto rico",
+  "saudi arabia",
+  "riyadh",
+  "jeddah",
+  "qatar",
+  "doha",
+  "bahrain",
+  "kuwait",
+  "oman",
+  "israel",
+  "tel aviv",
+  "egypt",
+  "cairo",
+  "south africa",
+  "johannesburg",
+  "cape town",
+  "nigeria",
+  "lagos",
+  "kenya",
+  "nairobi",
+  "morocco"
+ ]
+}
